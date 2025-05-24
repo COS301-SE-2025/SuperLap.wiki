@@ -35,3 +35,30 @@ Key features:
 
 ## 🏗️ Architecture Overview
 
+- **Unity**: Visual interface to upload tracks and display optimized racing lines.
+- **Express.js**: Backend REST API that serves data and communicates with the AI engine.
+- **MongoDB**: Stores track metadata, racing lines, and user data.
+
+---
+
+## 🧰 Technology Stack
+
+| Layer         | Technology            | Purpose                             |
+|---------------|------------------------|-------------------------------------|
+| Frontend      | Unity (C#)            | Visual interface and 3D rendering   |
+| Backend       | Node.js + Express     | REST API server                     |
+| Database      | MongoDB               | Track and AI data storage           |
+| AI/ML         | Python (PyTorch, OpenCV) | RL training and image processing    |
+| DevOps        | GitHub Actions        | CI/CD pipeline                      |
+| Testing       | Jest / Mocha (backend) | Unit & integration testing          |
+
+---
+
+## ⚙️ Setup & Installation
+
+### 🔧 API
+```bash
+cd API
+npm install
+npm start
+
