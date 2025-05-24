@@ -61,7 +61,7 @@ Key features:
 cd API
 npm install
 npm start
-bash```
+```bash
 
 ---
 
