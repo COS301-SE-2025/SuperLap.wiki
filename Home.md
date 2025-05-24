@@ -1,4 +1,4 @@
-``# 🏁 SuperLap Racing Line Optimization System – Wiki
+# 🏁 SuperLap Racing Line Optimization System – Wiki
 
 > **Team:** Quintessential  
 > **Client:** EPI-USE  
