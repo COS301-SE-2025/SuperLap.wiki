@@ -62,3 +62,20 @@ cd API
 npm install
 npm start
 
+---
+
+## 🧩 Use Cases
+
+|Use Case|Description|
+|--------|-----------|
+| Upload Track Image | User uploads a top-down image of a race track for processing |
+| View Optimized Racing Line | Retrieve and display the optimal line for a given track |
+| Simulate New Racing Line | Initiate Reinforcement Learning training process |
+
+## 👥 Team Members & Responsibilities
+
+## Meeting Logs
+
+
+
+
