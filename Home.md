@@ -1,4 +1,4 @@
-# 🏁 SuperLap Racing Line Optimization System – Wiki
+``# 🏁 SuperLap Racing Line Optimization System – Wiki
 
 > **Team:** Quintessential  
 > **Client:** EPI-USE  
@@ -61,8 +61,7 @@ Key features:
 cd API
 npm install
 npm start
-```bash
-
+```
 ---
 
 ## 🧩 Use Cases
