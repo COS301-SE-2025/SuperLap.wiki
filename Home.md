@@ -50,7 +50,7 @@ Key features:
 | Database      | MongoDB               | Track and AI data storage           |
 | AI/ML         | Python (PyTorch, OpenCV) | RL training and image processing    |
 | DevOps        | GitHub Actions        | CI/CD pipeline                      |
-| Testing       | Jest / Mocha (backend) | Unit & integration testing          |
+| Testing       | Mocha (backend) | Unit & integration testing          |
 
 ---
 
