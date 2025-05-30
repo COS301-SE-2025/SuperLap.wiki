@@ -58,7 +58,7 @@ Key features:
 
 ### 🔧 API
 ```bash
-cd API
+cd Backend/API
 npm install
 npm start
 ```
