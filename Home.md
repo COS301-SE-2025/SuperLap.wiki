@@ -64,8 +64,11 @@ npm start
 ```
 
 ### 🔧 Racing line optimizer
-```bash
-```
+1. **CD to this directory** (if you haven't already):
+
+    ```bash
+    cd Backend/RacelineOptimizer
+    ```
 ---
 
 ## 🧩 Use Cases
