@@ -23,6 +23,8 @@
 
 ## 📝 Project Overview
 
+![WireFrame](docs/images/Wireframe.png)
+
 The **SuperLap Racing Line Optimization System** uses reinforcement learning and computer vision to generate optimal racing lines for superbikes on a given track image. Riders and students can visualize AI-learned paths and performance insights through a custom Unity interface.
 
 Key features:
