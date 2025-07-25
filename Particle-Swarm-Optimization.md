@@ -121,6 +121,28 @@ var finalLine = pso.ClampToTrack(track, smoothed);
 
 ---
 
+## 📂 Running the Optimizer
+
+The `Program.cs` entry point lets you run PSO on `.bin` track files located in the `Input` directory. The executable will prompt you to select a file or run all:
+
+```plaintext
+Select a .bin file to process:
+1: Track1.bin
+2: Track2.bin
+3: Run all files
+Enter your choice (1 to 3):
+```
+
+For each selected file:
+
+- It calls `PSOInterface.Run(...)` to generate an optimized raceline.
+- The output is saved under `Output/<TrackName>/<TrackName>.bin`.
+- A debug image is generated using `EdgeDataVisualizer.DrawEdgesToImage(...)`.
+
+Make sure the `Input` folder contains valid `.bin` files.
+
+---
+
 ## 📌 Notes
 
 - `CornerDetector.CornerSegment` is used to determine corner directions and severities.
