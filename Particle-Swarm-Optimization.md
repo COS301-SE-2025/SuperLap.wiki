@@ -126,5 +126,4 @@ var finalLine = pso.ClampToTrack(track, smoothed);
 - `CornerDetector.CornerSegment` is used to determine corner directions and severities.
 - The raceline is optimized as a loop — the first and last positions are kept in sync.
 - Anti-stagnation logic ensures exploration by resetting bad particles and perturbing stuck ones.
-- Optimized for Unity, compatible with GPU offloading in future versions.
 
