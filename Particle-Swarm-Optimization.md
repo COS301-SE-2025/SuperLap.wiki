@@ -119,6 +119,8 @@ var smoothed = pso.SmoothRaceline(rawLine, iterations: 2);
 var finalLine = pso.ClampToTrack(track, smoothed);
 ```
 
+Try to use interface class instead of directly calling.
+
 ---
 
 ## 📂 Running the Optimizer
