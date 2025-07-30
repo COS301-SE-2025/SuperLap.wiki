@@ -26,9 +26,9 @@ Particles iteratively adjust their positions (ratios) based on:
 
 ```csharp
 public PSO(
-    float smoothnessWeight = 0f,
+    float smoothnessWeight = 10f,
     float distanceWeight = 0f,
-    float racingBiasWeight = 0.5f,
+    float racingBiasWeight = 0.21f,
     float inertiaStart = 0.6f,
     float inertiaEnd = 0.1f,
     float cognitiveWeight = 1.7f,
