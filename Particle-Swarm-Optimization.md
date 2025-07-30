@@ -113,7 +113,7 @@ Ensures all raceline points lie within track boundaries by projecting them onto 
 
 ```csharp
 var pso = new PSO(smoothnessWeight: 10f, distanceWeight: 0f, racingBiasWeight: 2.1f);
-var bestRatios = pso.Optimize(track, corners);
+var bestRatios = pso.Optimize(track, corners, cornerTrack);
 var rawLine = pso.GenerateRaceline(track, bestRatios);
 var smoothed = pso.SmoothRaceline(rawLine, iterations: 2);
 var finalLine = pso.ClampToTrack(track, smoothed);
