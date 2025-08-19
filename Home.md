@@ -106,5 +106,5 @@ However, our system has now been deployed and can be found on our website.
 
 
 ## Meeting Logs
-###Amber Werner
+### Amber Werner
 
