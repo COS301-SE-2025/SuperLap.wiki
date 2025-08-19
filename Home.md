@@ -137,4 +137,9 @@ However, our system has now been deployed and can be found on our website.
 - Genetic algorithm and motorcycle physics
 
 ### Sean van der Merwe
-
+- Documentation
+- API and Swager set up
+- Particle Swarm Optimization (Race line Optimization)
+- Integration
+- Game Integration
+- Deployment of System
