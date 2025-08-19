@@ -64,6 +64,8 @@ cd Backend/API
 npm install
 npm start
 ```
+However, our system has now been deployed and can be found on our website.
+
 ---
 ### 🔧 Racing line optimizer
 1. **CD to this directory** (if you haven't already):
