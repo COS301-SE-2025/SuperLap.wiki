@@ -7,7 +7,7 @@
 
 ---
 
-## 📚 Table of Content
+## 📚 Table of Contents
 1. [Project Overview](#project-overview)
 2. [Architecture Overview](#architecture-overview)
 3. [Technology Stack](#technology-stack)
