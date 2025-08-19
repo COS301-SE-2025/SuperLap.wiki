@@ -130,8 +130,8 @@ However, our system has now been deployed and can be found on our website.
 - CNN training
 
 ### Simon van der Merwe
-•	Documentation
-•	UI design
-•	CI/CD (DevOps)
-•	Integration
-•	Genetic algorithm and motorcycle physics
+- Documentation
+- UI design
+- CI/CD (DevOps)
+- Integration
+- Genetic algorithm and motorcycle physics
