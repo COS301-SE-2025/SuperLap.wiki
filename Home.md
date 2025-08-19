@@ -114,4 +114,9 @@ However, our system has now been deployed and can be found on our website.
 - Convolutional Neural Network (CNN) development
 - Organizing meetings
 
-### Qwinton Knocklein
+### Milan Kruger
+- Documentation
+- UI design
+- UI development
+- Integration 
+
