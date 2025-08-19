@@ -136,6 +136,5 @@ However, our system has now been deployed and can be found on our website.
 - Integration
 - Genetic algorithm and motorcycle physics
 
-Sean van der Merwe
-
+### Sean van der Merwe
 
