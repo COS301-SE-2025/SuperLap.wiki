@@ -121,3 +121,11 @@ However, our system has now been deployed and can be found on our website.
 - Integration 
 
 ### Qwinton Knocklein
+- Documentation
+- API
+- Image Processor Development
+- Testing
+- UI development
+- Centre-line drawing tool and mask creation
+- CNN training
+
