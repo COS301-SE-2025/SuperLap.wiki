@@ -1,4 +1,4 @@
-SuperLap supports **Sim Racing Telemetry (SRT)** integration to help MotoGP players analyze their laps against optimal racing lines
+SuperLap supports **Sim Racing Telemetry (SRT)** integration to help MotoGP players analyze their laps against optimal racing lines.
 
 ## Overview
 
