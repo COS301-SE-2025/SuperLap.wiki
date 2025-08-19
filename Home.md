@@ -104,6 +104,7 @@ However, our system has now been deployed and can be found on our website.
 
 ## 👥 Team Members & Responsibilities
 
-## Meeting Logs
 
+## Meeting Logs
+###Amber Werner
 
