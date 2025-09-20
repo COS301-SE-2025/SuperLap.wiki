@@ -6,8 +6,6 @@ The **Game Integration** feature allows you to:
 
 - Record laps from your game using **UDP Recording**.
 - Extract the raceline you drove.
-- Export your raceline to a **CSV file**.
-- Upload the CSV to SuperLap to visualize your lap overlapped with the **optimal racing line**.
 
 This gives you clear insights into your performance and areas for improvement.
 
