@@ -6,6 +6,7 @@ The **Game Integration** feature allows you to:
 
 - Record laps from your game using **UDP Recording**.
 - Extract the raceline you drove.
+- Save your recorded session to the database.
 
 This gives you clear insights into your performance and areas for improvement.
 
