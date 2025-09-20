@@ -1,4 +1,4 @@
-SuperLap supports recording MotoGP18 lap times using a built in UDP recorder
+SuperLap supports recording MotoGP18 lap times using a built in UDP recorder.
 
 ## Overview
 
