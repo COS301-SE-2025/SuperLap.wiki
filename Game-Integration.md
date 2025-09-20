@@ -5,7 +5,7 @@ SuperLap supports recording MotoGP18 lap times using a built in UDP recorder.
 The **Game Integration** feature allows you to:
 
 - Record laps from your game using **UDP Recording**.
-- Extract the raceline you drove
+- Extract the raceline you drove.
 
 This gives you clear insights into your performance and areas for improvement.
 
