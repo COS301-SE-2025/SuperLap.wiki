@@ -22,6 +22,8 @@ This gives you clear insights into your performance and areas for improvement.
    - Identify sections where you were slower or deviated from the optimal path.
    - Use this data to adjust your driving strategy and improve lap times.
 
+3. **Save Laps**
+   - Save laps to the database so you can go back to it and analyze it before starting a new session.
 ---
 
 **Enjoy analyzing your laps and shaving off precious milliseconds with SuperLap!**
