@@ -9,7 +9,7 @@ A comprehensive REST API for managing racing data, tracks, and users in the Supe
 - [[User Management](#user-management)]
 - [[Track Management](#track-management)]
 - [[Racing Data Management](#racing-data-management)]
-- [[File Operations](https://claude.ai/chat/39bfc356-4854-414d-942e-46b009b9eb1f#file-operations)](#file-operations)
+- [[File Operations](#file-operations)]
 - [[Statistics](https://claude.ai/chat/39bfc356-4854-414d-942e-46b009b9eb1f#statistics)](#statistics)
 - [[Error Handling](https://claude.ai/chat/39bfc356-4854-414d-942e-46b009b9eb1f#error-handling)](#error-handling)
 - [[Rate Limits](https://claude.ai/chat/39bfc356-4854-414d-942e-46b009b9eb1f#rate-limits)](#rate-limits)
