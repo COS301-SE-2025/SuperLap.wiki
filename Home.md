@@ -102,6 +102,20 @@ Applied within individual services for maintainability:
 - **Business Logic Layer**: Racing physics, optimization algorithms
 - **Data Access Layer**: Repository pattern abstracting database operations
 - **Infrastructure Layer**: External integrations, file systems
+
+### Data Architecture
+
+#### Database Design
+- **Primary Database**: MongoDB (schema-less, flexible data model)
+- **User Data**: Profiles, authentication, session management
+- **Track Data**: Uploaded images, processed layouts, optimization results
+- **Model Storage**: AI training states, cached results
+
+#### Data Flow
+1. **Image Upload**: Client → API Gateway → Image Processing Service
+2. **Processing**: Image Processing → Racing Line Optimization → Results Storage
+3. **Visualization**: Results → Visualization Service → Unity Client
+4. **Persistence**: All intermediate results stored in MongoDB for caching
 ---
 
 ## 🧰 Technology Stack
