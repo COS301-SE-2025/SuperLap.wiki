@@ -95,6 +95,13 @@ Asynchronous processing handles computationally intensive operations:
 - **Message Queuing**: Training jobs and simulation requests
 - **Event Notifications**: Real-time updates to frontend when processing completes
 - **Parallel Processing**: Multiple racing line scenarios can be evaluated simultaneously
+
+#### 3. Layered Architecture
+Applied within individual services for maintainability:
+- **Presentation Layer**: Unity UI components, web interfaces
+- **Business Logic Layer**: Racing physics, optimization algorithms
+- **Data Access Layer**: Repository pattern abstracting database operations
+- **Infrastructure Layer**: External integrations, file systems
 ---
 
 ## 🧰 Technology Stack
