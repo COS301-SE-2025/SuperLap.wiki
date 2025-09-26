@@ -74,6 +74,14 @@ The backend is decomposed into autonomous, independently deployable services:
 - **Input**: Processed track data, simulation parameters
 - **Output**: Optimal racing line coordinates, estimated lap times
 
+##### **API Gateway Service**
+- **Technology**: Node.js
+- **Responsibilities**:
+  - Request routing and orchestration
+  - Authentication and authorization
+  - Rate limiting and security enforcement
+- **Patterns**: Centralized entry point for all external requests
+
 ---
 
 ## 🧰 Technology Stack
