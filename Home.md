@@ -116,6 +116,15 @@ Applied within individual services for maintainability:
 2. **Processing**: Image Processing → Racing Line Optimization → Results Storage
 3. **Visualization**: Results → Visualization Service → Unity Client
 4. **Persistence**: All intermediate results stored in MongoDB for caching
+
+### Architectural Trade-offs and Constraints
+
+#### Benefits
+- **Modularity**: Independent development and deployment of services
+- **Scalability**: Services scale independently based on demand
+- **Maintainability**: Clear separation of concerns and responsibilities
+- **Performance**: Optimized resource allocation and caching strategies
+
 ---
 
 ## 🧰 Technology Stack
