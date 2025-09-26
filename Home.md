@@ -64,6 +64,16 @@ The backend is decomposed into autonomous, independently deployable services:
   - Image preprocessing for AI analysis
 - **Input**: JPEG/PNG track images (≤10MB)
 - **Output**: Standardized track layout data
+
+##### **Racing Line Optimization Service** 
+- **Technology**: C# with Unity integration
+- **Responsibilities**:
+  - Particle Swarm Optimization (current implementation)
+  - Physics-based racing line simulation
+  - Performance metrics calculation
+- **Input**: Processed track data, simulation parameters
+- **Output**: Optimal racing line coordinates, estimated lap times
+
 ---
 
 ## 🧰 Technology Stack
