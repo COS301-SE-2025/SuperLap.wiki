@@ -82,6 +82,15 @@ The backend is decomposed into autonomous, independently deployable services:
   - Rate limiting and security enforcement
 - **Patterns**: Centralized entry point for all external requests
 
+##### **Visualization Service**
+- **Technology**: Unity with C# backend
+- **Responsibilities**:
+  - 3D track rendering and simulation
+  - Racing line overlay generation
+  - Real-time performance visualization
+- **Output**: Interactive 3D visualizations, performance dashboards
+
+
 ---
 
 ## 🧰 Technology Stack
