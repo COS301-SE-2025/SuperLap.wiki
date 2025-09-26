@@ -56,6 +56,14 @@ This separation allows computationally intensive tasks to be offloaded while mai
 #### 1. Microservices Architecture
 The backend is decomposed into autonomous, independently deployable services:
 
+##### **Track Image Processing Service**
+- **Technology**: Python with OpenCV
+- **Responsibilities**: 
+  - Binary image conversion and normalization
+  - Track boundary detection and validation
+  - Image preprocessing for AI analysis
+- **Input**: JPEG/PNG track images (≤10MB)
+- **Output**: Standardized track layout data
 ---
 
 ## 🧰 Technology Stack
