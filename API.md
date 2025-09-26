@@ -13,7 +13,7 @@ A comprehensive REST API for managing racing data, tracks, and users in the Supe
 - [[Statistics](#statistics)]
 - [[Error Handling](#error-handling)]
 - [[Rate Limits](#rate-limits)]
-- [[Testing](https://claude.ai/chat/39bfc356-4854-414d-942e-46b009b9eb1f#testing)](#testing)
+- [[Testing](#testing)]
 
 ## Overview
 
