@@ -130,6 +130,12 @@ Applied within individual services for maintainability:
 - **Network Dependency**: Core features require stable internet connectivity
 - **Resource Requirements**: AI processing demands GPU-capable infrastructure
 - **Data Consistency**: Eventual consistency model across distributed services
+
+#### Design Decisions
+- **Hybrid Deployment**: Balances performance with accessibility
+- **Technology Diversity**: Each service uses optimal technology for its domain
+- **Quality-First**: Architecture driven by non-functional requirements
+- **Future-Proofing**: Modular design supports algorithm upgrades and feature additions
 ---
 
 ## 🧰 Technology Stack
