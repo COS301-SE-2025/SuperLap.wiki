@@ -49,6 +49,9 @@ The system follows a **hybrid client-server architecture** where:
 - **Processing Tier**: External API services hosted on cloud infrastructure
 - **Data Tier**: Remote MongoDB database for user data and system persistence
 
+This separation allows computationally intensive tasks to be offloaded while maintaining local responsiveness and reducing hardware requirements on client machines.
+
+
 ---
 
 ## 🧰 Technology Stack
