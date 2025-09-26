@@ -37,9 +37,9 @@ Key features:
 
 ## 🏗️ Architecture Overview
 
-- **Unity**: Visual interface to upload tracks and display optimized racing lines.
-- **Express.js**: Backend REST API that serves data and communicates with the AI engine.
-- **MongoDB**: Stores track metadata, racing lines, and user data.
+### System Architecture Philosophy
+
+The SuperLap system employs a **quality-driven architectural design** strategy that prioritizes performance, scalability, and maintainability. The architecture combines multiple patterns including microservices, event-driven architecture, and layered design to meet diverse non-functional requirements ranging from real-time performance to security and cost constraints.
 
 ---
 
