@@ -3,7 +3,7 @@
 A comprehensive REST API for managing racing data, tracks, and users in the Superlap racing application. This API provides endpoints for uploading lap data, managing track information, user authentication, and data analytics.
 
 ## Table of Contents
-- [[Overview](#overview)](#overview)
+- [[Overview](#overview)]
 - [[Authentication](https://claude.ai/chat/39bfc356-4854-414d-942e-46b009b9eb1f#authentication)](#authentication)
 - [[Data Models](https://claude.ai/chat/39bfc356-4854-414d-942e-46b009b9eb1f#data-models)](#data-models)
 - [[User Management](https://claude.ai/chat/39bfc356-4854-414d-942e-46b009b9eb1f#user-management)](#user-management)
