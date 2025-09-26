@@ -41,6 +41,14 @@ Key features:
 
 The SuperLap system employs a **quality-driven architectural design** strategy that prioritizes performance, scalability, and maintainability. The architecture combines multiple patterns including microservices, event-driven architecture, and layered design to meet diverse non-functional requirements ranging from real-time performance to security and cost constraints.
 
+### High-Level Architecture
+
+#### Deployment Model
+The system follows a **hybrid client-server architecture** where:
+- **Client Tier**: Desktop application (SuperLap.exe) installed locally on Windows PCs
+- **Processing Tier**: External API services hosted on cloud infrastructure
+- **Data Tier**: Remote MongoDB database for user data and system persistence
+
 ---
 
 ## 🧰 Technology Stack
