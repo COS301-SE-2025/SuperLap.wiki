@@ -125,6 +125,11 @@ Applied within individual services for maintainability:
 - **Maintainability**: Clear separation of concerns and responsibilities
 - **Performance**: Optimized resource allocation and caching strategies
 
+#### Constraints
+- **Complexity**: Distributed system complexity requires sophisticated monitoring
+- **Network Dependency**: Core features require stable internet connectivity
+- **Resource Requirements**: AI processing demands GPU-capable infrastructure
+- **Data Consistency**: Eventual consistency model across distributed services
 ---
 
 ## 🧰 Technology Stack
