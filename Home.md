@@ -90,7 +90,11 @@ The backend is decomposed into autonomous, independently deployable services:
   - Real-time performance visualization
 - **Output**: Interactive 3D visualizations, performance dashboards
 
-
+#### 2. Event-Driven Architecture (EDA)
+Asynchronous processing handles computationally intensive operations:
+- **Message Queuing**: Training jobs and simulation requests
+- **Event Notifications**: Real-time updates to frontend when processing completes
+- **Parallel Processing**: Multiple racing line scenarios can be evaluated simultaneously
 ---
 
 ## 🧰 Technology Stack
