@@ -51,6 +51,10 @@ The system follows a **hybrid client-server architecture** where:
 
 This separation allows computationally intensive tasks to be offloaded while maintaining local responsiveness and reducing hardware requirements on client machines.
 
+### Core Architectural Patterns
+
+#### 1. Microservices Architecture
+The backend is decomposed into autonomous, independently deployable services:
 
 ---
 
