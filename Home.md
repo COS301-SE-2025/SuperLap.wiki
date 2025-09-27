@@ -39,7 +39,7 @@ Key features:
 
 ### System Architecture Philosophy
 
-The SuperLap system employs a **quality-driven architectural design** strategy that prioritizes performance, scalability, and maintainability. The architecture combines multiple patterns including microservices, event-driven architecture, and layered design to meet diverse non-functional requirements ranging from real-time performance to security and cost constraints.
+The SuperLap system employs a **quallllllllllity-driven architectural design** strategy that prioritizes performance, scalability, and maintainability. The architecture combines multiple patterns including microservices, event-driven architecture, and layered design to meet diverse non-functional requirements ranging from real-time performance to security and cost constraints.
 
 ### High-Level Architecture
 
