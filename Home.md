@@ -9,9 +9,9 @@
 
 ## 📚 Table of Contents
 1. [Project Overview](#-project-overview)
-2. [Architecture Overview](#-architecture-overview)
+2. [Architecture Overview](#%EF%B8%8F-architecture-overview)
 3. [Technology Stack](#-technology-stack)
-4. [Setup & Installation](#-setup--installation)
+4. [Setup & Installation](#%EF%B8%8F-setup--installation)
 5. [API Documentation](#-api)
 6. [Use Cases](#-use-cases)
 7. [Team & Responsibilities](#-team-members--responsibilities)
