@@ -8,16 +8,16 @@
 ---
 
 ## 📚 Table of Contents
-1. [Project Overview](#project-overview)
-2. [Architecture Overview](#architecture-overview)
-3. [Technology Stack](#technology-stack)
-4. [Setup & Installation](#setup--installation)
-5. [API Documentation](#api-documentation)
-6. [Use Cases](#use-cases)
-7. [Team & Responsibilities](#team--responsibilities)
-8. [Meeting Logs](#meeting-logs)
-9. [Development Guidelines](#development-guidelines)
-10. [Future Enhancements](#future-enhancements)
+1. [Project Overview](#-project-overview)
+2. [Architecture Overview](#-architecture-overview)
+3. [Technology Stack](#-technology-stack)
+4. [Setup & Installation](#-setup--installation)
+5. [API Documentation](#-api-documentation)
+6. [Use Cases](#-use-cases)
+7. [Team & Responsibilities](#-team--responsibilities)
+8. [Meeting Logs](#-meeting-logs)
+9. [Development Guidelines](#-development-guidelines)
+10. [Future Enhancements](#-future-enhancements)
 
 ---
 
