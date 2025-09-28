@@ -1,6 +1,6 @@
 # 🏁 SuperLap Racing Line Optimization System – Wiki
 
-> **Team:** Quintessential 
+> **Team:** Quintessential
 > **Client:** EPI-USE  
 > **Course:** COS301 – Software Engineering Capstone Project  
 > **Year:** 2025
