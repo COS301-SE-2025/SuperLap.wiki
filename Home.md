@@ -2,7 +2,7 @@
 
 > **Team:** Quintessential 
 > **Client:** EPI-USE  
-> **Course:** COS301 – Software Engineering Capstone Project  
+> **Course:** COS301 – Software Engineering Capstone Project 
 > **Year:** 2025
 
 ---
