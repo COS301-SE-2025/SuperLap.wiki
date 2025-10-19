@@ -1,7 +1,8 @@
+---
 - [Software Requirements Specification](https://github.com/COS301-SE-2025/SuperLap/blob/main/docs/SRS.pdf)
 - [Functional Requirements](https://github.com/COS301-SE-2025/SuperLap/blob/main/docs/FunctionalRequirements.pdf)
 - [Architectural Requirements](https://github.com/COS301-SE-2025/SuperLap/blob/main/docs/ArchitecturalRequirements.pdf)
-
+---
 
 + [Deployment Model](https://github.com/COS301-SE-2025/SuperLap/blob/main/docs/DeploymentModel.pdf)
 - [Architecture Diagram](https://github.com/COS301-SE-2025/SuperLap/blob/main/docs/images/ArchitectureDiagram.png)
