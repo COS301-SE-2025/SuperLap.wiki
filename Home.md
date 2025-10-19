@@ -13,11 +13,8 @@
 3. [Technology Stack](#-technology-stack)
 4. [Setup & Installation](#%EF%B8%8F-setup--installation)
 5. [API Documentation](#-api)
-6. [Use Cases](#-use-cases)
-7. [Team & Responsibilities](#-team-members--responsibilities)
-8. [Meeting Logs](#-meeting-logs)
-9. [Development Guidelines](#-development-guidelines)
-10. [Future Enhancements](#-future-enhancements)
+6. [Team & Responsibilities](#-team-members--responsibilities)
+7. [Future Enhancements](#-future-enhancements)
 
 ---
 
@@ -189,14 +186,6 @@ However, our system has now been deployed and can be found on our website.
     ```
 ---
 
-## 🧩 Use Cases
-
-|Use Case|Description|
-|--------|-----------|
-| Upload Track Image | User uploads a top-down image of a race track for processing |
-| View Optimized Racing Line | Retrieve and display the optimal line for a given track |
-| Simulate New Racing Line | Initiate Reinforcement Learning training process |
-
 ## 👥 Team Members & Responsibilities
 
 ### Amber Werner
@@ -236,3 +225,6 @@ However, our system has now been deployed and can be found on our website.
 - Integration
 - Game Integration
 - Deployment of System
+
+## Future Enhancements
+In the future development of the Super Lap project, we plan to enable users to interact with the topology of the race lines, a feature that is not yet implemented. We also aim to expand the project with enhanced physics-based functionality and simulations.
